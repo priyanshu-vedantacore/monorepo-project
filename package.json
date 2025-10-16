@@ -1,0 +1,18 @@
+{
+  "name": "my-monorepo",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:retail": "pnpm --filter retail dev",
+    "dev:food": "pnpm --filter food dev",
+    "dev:crm": "pnpm --filter crm dev"
+  },
+  "devDependencies": {
+    "next": "15.5.5",
+    "react": "18.2.0",
+    "react-dom": "18.2.0"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "crm",
+  "private": true,
+  "dependencies": {
+    "next": "15.5.5",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "@myorg/ui": "workspace:*"
+  },
+  "scripts": {
+    "dev": "next dev -p 3001"
+  }
+}
